@@ -13,4 +13,9 @@ TorusBlock.addTorusBlock(@NotNull Material material, int meta, float rangeMod, f
 `conductivity` is the additional energy loss modifier when the whole torus is made out of this block. 0.5f would mean half energy is lost 1.0f would mean no energy lost
 **!Note!** the conductivity will be multippied with the result of the `IEnergyLossFunction`
 `maxVoltage` (a value between 0 (ULV) and 14 (MAX)) is the maximum voltage the tower can emitt when all blocks have at least this maxVoltage. f.e. if all blocks have maxVoltage 3 (HV), but one has 2 (MV) then the tower can only emitt MV power
+
+```zenscript
+ addTorusBlock(IBlockState blockState, float rangeMod, float conductivity, int maxVoltage)
+```
+this is the same as above exept of material and meta you specify a blockstate
  
