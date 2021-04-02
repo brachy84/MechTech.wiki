@@ -18,4 +18,10 @@ TorusBlock.addTorusBlock(@NotNull Material material, int meta, float rangeMod, f
  addTorusBlock(IBlockState blockState, float rangeMod, float conductivity, int maxVoltage)
 ```
 this is the same as above exept of material and meta you specify a blockstate
+
+to remove blocks use
+```zenscript
+removeTorusBlock(Material material, int meta)
+removeTorusBlock(IBlockState blockState)
+```
  
