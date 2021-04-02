@@ -10,4 +10,4 @@ TorusBlock.addTorusBlock(@NotNull Material material, int meta, float rangeMod, f
 `material` is the block material to use f.e. `<material:aluminium>`\
 `meta` is the meta of the material block\
 `rangeMod` is the additional rangeModifier when the whole torus is made out of this block. `1.0f` would have no effect and `0.5f` would be half range\
-`conductivity` is the additional energy loss modifier when the whole torus is made out of this block.
+`conductivity` is the additional energy loss modifier when the whole torus is made out of this block. 0.5f would mean half energy is lost 1.0f would mean no energy lost
