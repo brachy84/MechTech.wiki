@@ -1,6 +1,4 @@
-# DEPRECATED
-
-The Tesla Tower is multiblock available at EV for Wireless power transmission. (There should be enough configs to gate it to any voltage)
+The Tesla Tower is multiblock available at ZPM for Wireless power transmission. (There should be enough configs to gate it to any voltage)
 It is highly configurable with config and crafttweaker
 
 ## How it works
